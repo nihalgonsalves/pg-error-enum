@@ -1,4 +1,22 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
-  "ignorePatterns": ["CHANGELOG.md"]
+  "ignorePatterns": ["CHANGELOG.md"],
+  "sortImports": {
+    "customGroups": [
+      {
+        "groupName": "org-scope",
+        "elementNamePattern": ["@nihalgonsalves/**"]
+      }
+    ],
+    "groups": [
+      ["side_effect", "side_effect_style"],
+      ["builtin"],
+      ["external", "type-external"],
+      ["org-scope"],
+      ["internal", "type-internal"],
+      ["parent", "type-parent"],
+      ["sibling", "type-sibling"],
+      ["index", "type-index"]
+    ]
+  }
 }
